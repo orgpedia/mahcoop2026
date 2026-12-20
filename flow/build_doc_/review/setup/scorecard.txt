@@ -21,7 +21,7 @@ no GR code                                         1 (1.1%)               -     
 no issue date, nor the portal's                      0 (0%)               -               -          0 (0%) 
 no decision section                                  0 (0%)               -               -          0 (0%) 
 no masthead section                                  0 (0%)               -               -          0 (0%) 
-no signature section                               4 (4.3%)               -               -        4 (4.3%) 
+no signature section                                 0 (0%)               -               -          0 (0%) 
 a section found without its heading                9 (9.7%)               -               -        9 (9.7%) 
 with tables                                      41 (44.1%)               -               -      41 (44.1%) 
 a table cell spilling                              1 (1.1%)               -               -        1 (1.1%) 

@@ -2,7 +2,7 @@
  "dept": "mahcoop2026",
  "grs": 93,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 93,
   "to_read": 93,
@@ -107,10 +107,10 @@
    "from 2020": 0.0
   },
   "no signature section": {
-   "all": 4.3,
+   "all": 0.0,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 4.3
+   "from 2020": 0.0
   },
   "a section found without its heading": {
    "all": 9.7,
@@ -344,13 +344,13 @@
   },
   "no signature section": {
    "all": [
-    4,
+    0,
     93
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    4,
+    0,
     93
    ]
   },
@@ -503,6 +503,13 @@
    "issues": 7,
    "share": 7.5,
    "grs": 7
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 6,
+   "share": 6.5,
+   "grs": 6
   },
   "core:text_suspect": {
    "step": "text_check",
