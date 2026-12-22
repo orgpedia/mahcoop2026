@@ -1,10 +1,10 @@
-mahcoop2026: 93 GRs read (0 set aside, left out)
+mahcoop2026: 95 GRs read (0 set aside, left out)
 
 each cell: how many, and their share of the column's GRs (or of what the measure says, [of ...])
 
                                                          all     before 2010       2010-2019       from 2020
-GRs                                                       93               0               0              93
-pages                                                    389               0               0             389
+GRs                                                       95               0               0              95
+pages                                                    393               0               0             393
 pages read by OCR                                          0               0               0               0
 
 scans (a page with no text layer)                    0 (0%)               -               -          0 (0%) 
@@ -13,7 +13,7 @@ pages read by OCR [of pages]                         0 (0%)               -     
 words a page (median)                                   250               -               -             250 
 under 30 words a page                                0 (0%)               -               -          0 (0%) 
 characters not converted                           3 (3.2%)               -               -        3 (3.2%) 
-no subject                                         2 (2.2%)               -               -        2 (2.2%) 
+no subject                                         2 (2.1%)               -               -        2 (2.1%) 
 no order number                                      0 (0%)               -               -          0 (0%) 
 no order kind                                        0 (0%)               -               -          0 (0%) 
 no issue date                                        0 (0%)               -               -          0 (0%) 
@@ -22,15 +22,15 @@ no issue date, nor the portal's                      0 (0%)               -     
 no decision section                                  0 (0%)               -               -          0 (0%) 
 no masthead section                                  0 (0%)               -               -          0 (0%) 
 no signature section                                 0 (0%)               -               -          0 (0%) 
-a section found without its heading                9 (9.7%)               -               -        9 (9.7%) 
-with tables                                      41 (44.1%)               -               -      41 (44.1%) 
+a section found without its heading                9 (9.5%)               -               -        9 (9.5%) 
+with tables                                      43 (45.3%)               -               -      43 (45.3%) 
 a table cell spilling                              1 (1.1%)               -               -        1 (1.1%) 
 a scan's table not kept                              0 (0%)               -               -          0 (0%) 
-flagged: a sentence cut in two                     9 (9.7%)               -               -        9 (9.7%) 
-flagged: a table to check                          5 (5.4%)               -               -        5 (5.4%) 
+flagged: a sentence cut in two                     9 (9.5%)               -               -        9 (9.5%) 
+flagged: a table to check                          5 (5.3%)               -               -        5 (5.3%) 
 flagged: list lines read as one paragraph          1 (1.1%)               -               -        1 (1.1%) 
-flagged: suspect characters                        7 (7.5%)               -               -        7 (7.5%) 
-issue date = portal's date (of those read)        93 (100%)               -               -       93 (100%) 
+flagged: suspect characters                        7 (7.4%)               -               -        7 (7.4%) 
+issue date = portal's date (of those read)        95 (100%)               -               -       95 (100%) 
 GR code = portal's code (of those read)                   -               -               -               - 
 
 (no other department's scorecard: nothing compared)
