@@ -1,36 +1,36 @@
-mahcoop2026: 95 GRs read (0 set aside, left out)
+mahcoop2026: 97 GRs read (0 set aside, left out)
 
 each cell: how many, and their share of the column's GRs (or of what the measure says, [of ...])
 
                                                          all     before 2010       2010-2019       from 2020
-GRs                                                       95               0               0              95
-pages                                                    393               0               0             393
+GRs                                                       97               0               0              97
+pages                                                    401               0               0             401
 pages read by OCR                                          0               0               0               0
 
 scans (a page with no text layer)                    0 (0%)               -               -          0 (0%) 
 legacy font or hidden text, read by OCR              0 (0%)               -               -          0 (0%) 
 pages read by OCR [of pages]                         0 (0%)               -               -          0 (0%) 
-words a page (median)                                   250               -               -             250 
+words a page (median)                                   251               -               -             251 
 under 30 words a page                                0 (0%)               -               -          0 (0%) 
-characters not converted                           3 (3.2%)               -               -        3 (3.2%) 
+characters not converted                           4 (4.1%)               -               -        4 (4.1%) 
 no subject                                         2 (2.1%)               -               -        2 (2.1%) 
 no order number                                      0 (0%)               -               -          0 (0%) 
 no order kind                                        0 (0%)               -               -          0 (0%) 
 no issue date                                        0 (0%)               -               -          0 (0%) 
-no GR code                                         1 (1.1%)               -               -        1 (1.1%) 
+no GR code                                           1 (1%)               -               -          1 (1%) 
 no issue date, nor the portal's                      0 (0%)               -               -          0 (0%) 
 no decision section                                  0 (0%)               -               -          0 (0%) 
 no masthead section                                  0 (0%)               -               -          0 (0%) 
 no signature section                                 0 (0%)               -               -          0 (0%) 
-a section found without its heading                9 (9.5%)               -               -        9 (9.5%) 
-with tables                                      43 (45.3%)               -               -      43 (45.3%) 
-a table cell spilling                              1 (1.1%)               -               -        1 (1.1%) 
+a section found without its heading                9 (9.3%)               -               -        9 (9.3%) 
+with tables                                      44 (45.4%)               -               -      44 (45.4%) 
+a table cell spilling                                1 (1%)               -               -          1 (1%) 
 a scan's table not kept                              0 (0%)               -               -          0 (0%) 
-flagged: a sentence cut in two                     9 (9.5%)               -               -        9 (9.5%) 
-flagged: a table to check                          5 (5.3%)               -               -        5 (5.3%) 
-flagged: list lines read as one paragraph          1 (1.1%)               -               -        1 (1.1%) 
-flagged: suspect characters                        7 (7.4%)               -               -        7 (7.4%) 
-issue date = portal's date (of those read)        95 (100%)               -               -       95 (100%) 
+flagged: a sentence cut in two                     9 (9.3%)               -               -        9 (9.3%) 
+flagged: a table to check                          5 (5.2%)               -               -        5 (5.2%) 
+flagged: list lines read as one paragraph            1 (1%)               -               -          1 (1%) 
+flagged: suspect characters                        7 (7.2%)               -               -        7 (7.2%) 
+issue date = portal's date (of those read)        97 (100%)               -               -       97 (100%) 
 GR code = portal's code (of those read)                   -               -               -               - 
 
 (no other department's scorecard: nothing compared)
